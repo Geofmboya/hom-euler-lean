@@ -1,6 +1,9 @@
-# The Euler bracket and Proj
+# HomEuler — Lean 4 companion to *The Euler Bracket and Proj*
 
-Lean 4 source accompanying the paper. This release pins Lean and mathlib to v4.19.0. The build and axiom audit were verified on Windows. A macOS build has yet to be verified. All eight declarations checked by HomEuler/Audit.lean depend only on axioms from the set propext, Classical.choice, and Quot.sound. See AUDIT.txt for the build result and full audit output.
+HomEuler formalizes the Euler coefficient bracket, regular Hom–Lie twists, and the recovery of graded multiplication. The project pins Lean and mathlib to `v4.19.0`.
+
+A fresh checkout built successfully on Windows. The eight declarations audited by [`HomEuler/Audit.lean` (HomEuler/Audit.lean) depend only on `propext`, `Classical.choice`, and `Quot.sound`, or a subset of these. 
+See [`AUDIT.txt`](AUDIT.txt) for the build result and full audit output.
 
 ## Modules
 
