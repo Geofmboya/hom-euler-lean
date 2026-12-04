@@ -1,0 +1,20 @@
+HomEuler verification
+Toolchain: Lean 4.19.0, Lake 5.0.0-6caaee8
+Mathlib: v4.19.0 (c44e0c8ee63ca166450922a373c7409c5d26b00b)
+Platform: Windows PowerShell 5.1
+
+lake build
+Build completed successfully.
+
+lake env lean HomEuler/Audit.lean
+'HomEuler.EulerData.bracket_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HomEuler.twist_homJacobi' depends on axioms: [propext, Quot.sound]
+'HomEuler.untwist_jacobi' depends on axioms: [propext, Quot.sound]
+'HomEuler.EulerData.weight_from_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HomEuler.EulerData.map_mul_of_equal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HomEuler.EulerData.map_mul_of_homogeneous_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HomEuler.EulerData.anchoredWord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HomEuler.EulerData.anchoredSum_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The build reported non-blocking linter messages for deprecated summation
+notation and unused section assumptions.
